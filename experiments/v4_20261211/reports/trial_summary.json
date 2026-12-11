@@ -1,0 +1,127 @@
+{
+  "selected_source": null,
+  "promote": false,
+  "selections": {
+    "selection": {
+      "status": "not_promoted_holdout",
+      "development": [
+        {
+          "model": "runs/v4/league/iteration_000001.pt",
+          "wins": 3,
+          "losses": 8,
+          "draws": 1,
+          "truncated": 0,
+          "score_finished": 0.2916666666666667
+        },
+        {
+          "model": "runs/v4/league/iteration_000002.pt",
+          "wins": 5,
+          "losses": 7,
+          "draws": 0,
+          "truncated": 0,
+          "score_finished": 0.4166666666666667
+        },
+        {
+          "model": "runs/v4/league/iteration_000003.pt",
+          "wins": 7,
+          "losses": 5,
+          "draws": 0,
+          "truncated": 0,
+          "score_finished": 0.5833333333333334
+        }
+      ],
+      "selected_model": "runs/v4/league/iteration_000003.pt",
+      "promote": false,
+      "holdout_score": 0.484375,
+      "paired_95_interval": [
+        0.296875,
+        0.671875
+      ]
+    },
+    "anchor_selection": {
+      "model": "runs/v4/anchored_025.pt",
+      "anchor_new_weight": 0.25,
+      "development_seed": 1100000,
+      "development_games": 12,
+      "holdout_seed": 1400000,
+      "holdout_games": 32,
+      "regression_seed": 1500000,
+      "reason": "First two league checkpoints lost the development comparison.",
+      "promote": false,
+      "development_score": 0.5833333333333334,
+      "holdout_score": 0.5625,
+      "paired_95_interval": [
+        0.4054687500000007,
+        0.71875
+      ],
+      "status": "not_promoted_holdout"
+    },
+    "matched_selection": {
+      "training": {
+        "rounds": 2,
+        "games": 32,
+        "steps": 300,
+        "lr": 5e-05,
+        "seed": 611200,
+        "simulations": 8,
+        "frozen_simulations": 8,
+        "frozen_depth": 3
+      },
+      "development_seed": 1700000,
+      "development_games": 12,
+      "holdout_seed": 1800000,
+      "holdout_games": 32,
+      "regression_seed": 1900000,
+      "promote": false,
+      "reason": "Test a matched tactical opponent and reduce update size after unstable earlier updates.",
+      "development": [
+        {
+          "model": "runs/v4/matched/iteration_000001.pt",
+          "wins": 5,
+          "losses": 6,
+          "draws": 1,
+          "truncated": 0,
+          "score_finished": 0.4583333333333333
+        },
+        {
+          "model": "runs/v4/matched/iteration_000002.pt",
+          "wins": 5,
+          "losses": 6,
+          "draws": 1,
+          "truncated": 0,
+          "score_finished": 0.4583333333333333
+        }
+      ],
+      "selected_model": "runs/v4/matched/iteration_000001.pt",
+      "status": "not_promoted_development"
+    },
+    "balanced_selection": {
+      "name": "balanced",
+      "checkpoint": "runs/v4/balanced/iteration_000001.pt",
+      "development_seed": 2000000,
+      "holdout_seed": 2100000,
+      "regression_seed": 2200000,
+      "development_games": 12,
+      "holdout_games": 32,
+      "regression_games": 12,
+      "promote": false,
+      "holdout_min_score": 0.625,
+      "heuristic_min_score": 0.9,
+      "development_score": 0.20833333333333334,
+      "status": "not_promoted_development",
+      "model_sha256": "fdc03d7ab9a551e25d6e05692f2dbe41e05042178383ed29844be2b1252a7d63"
+    }
+  },
+  "selected_sha256": null,
+  "reports": [
+    "development_000001.json",
+    "development_000002.json",
+    "development_000003.json",
+    "development_anchored_025.json",
+    "development_balanced.json",
+    "development_matched_000001.json",
+    "development_matched_000002.json",
+    "holdout_anchored_vs_v3.json",
+    "holdout_vs_v3.json"
+  ]
+}

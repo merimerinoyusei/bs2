@@ -34,6 +34,12 @@ def main():
     league.add_argument("--output", default="runs/league")
     league.add_argument("--init", default="runs/strong/best.pt")
     league.add_argument("--frozen", default="runs/strong/best.pt")
+    league.add_argument("--frozen-simulations", type=int, default=16,
+                        help="Search simulations for the frozen training opponent")
+    league.add_argument("--frozen-depth", type=int, choices=(1, 2, 3), default=2,
+                        help="Tactical depth for the frozen training opponent")
+    league.add_argument("--balanced-seats", action="store_true",
+                        help="Alternate candidate seats within each opponent kind; use games divisible by 8")
     league.add_argument("--replay", default="runs/strong/replay_000004.npz")
     league.add_argument("--resume")
     league.add_argument("--rounds", type=int, default=3)

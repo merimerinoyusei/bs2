@@ -1,0 +1,38 @@
+{
+  "training": {
+    "rounds": 3,
+    "games_per_round": 16,
+    "simulations": 8,
+    "lr": 0.0001,
+    "steps": 400,
+    "seed": 611120
+  },
+  "development": {
+    "games_per_checkpoint": 12,
+    "seed": 1100000,
+    "simulations": 16,
+    "tactical_depth": 3
+  },
+  "holdout": {
+    "games": 32,
+    "seed": 1200000,
+    "simulations": 48,
+    "tactical_depth": 3
+  },
+  "heuristic_regression": {
+    "games": 12,
+    "seed": 1300000
+  },
+  "gate": {
+    "min_holdout_score": 0.625,
+    "paired_bootstrap_lower_95_above": 0.5,
+    "min_heuristic_score": 0.9,
+    "allowed_truncated": 0
+  },
+  "bootstrap": {
+    "resamples": 20000,
+    "seed": 611122
+  },
+  "timing_note": "Equal simulations; no per-move deadline in offline evaluation.",
+  "windows_portable": "The pre-existing portable ZIP still contains frozen V3."
+}

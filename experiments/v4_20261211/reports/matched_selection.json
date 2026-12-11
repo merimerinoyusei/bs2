@@ -1,0 +1,39 @@
+{
+  "training": {
+    "rounds": 2,
+    "games": 32,
+    "steps": 300,
+    "lr": 5e-05,
+    "seed": 611200,
+    "simulations": 8,
+    "frozen_simulations": 8,
+    "frozen_depth": 3
+  },
+  "development_seed": 1700000,
+  "development_games": 12,
+  "holdout_seed": 1800000,
+  "holdout_games": 32,
+  "regression_seed": 1900000,
+  "promote": false,
+  "reason": "Test a matched tactical opponent and reduce update size after unstable earlier updates.",
+  "development": [
+    {
+      "model": "runs/v4/matched/iteration_000001.pt",
+      "wins": 5,
+      "losses": 6,
+      "draws": 1,
+      "truncated": 0,
+      "score_finished": 0.4583333333333333
+    },
+    {
+      "model": "runs/v4/matched/iteration_000002.pt",
+      "wins": 5,
+      "losses": 6,
+      "draws": 1,
+      "truncated": 0,
+      "score_finished": 0.4583333333333333
+    }
+  ],
+  "selected_model": "runs/v4/matched/iteration_000001.pt",
+  "status": "not_promoted_development"
+}

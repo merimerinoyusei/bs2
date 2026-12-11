@@ -1,4 +1,4 @@
-"""Experimental league training against a frozen v2 opponent.
+"""Experimental league training against a frozen reference opponent.
 
 Unlike v2's easy-opponent curriculum, half the games target the frozen release.
 Recent search targets receive half the minibatch. Value labels are explicitly
@@ -35,15 +35,21 @@ class BalancedReplay:
 
 
 def league_game(job):
-    seed, actor, frozen, simulations, max_turns, kind = job
+    seed, actor, frozen, simulations, max_turns, kind, *options = job
     torch.set_num_threads(1)
     model, _ = load_checkpoint(actor)
     evaluator = NeuralEvaluator(model)
     search = MatrixMCTS(evaluator, simulations, seed=seed+10_000, tactical_depth=3)
     rng = random.Random(seed)
     state = initial_state(rng)
-    seat = seed % 2
-    opponent = Agent(frozen if kind == 'frozen' else 'heuristic', 16, seed=seed+20_000)
+    settings = options[0] if options else (16, 2)
+    frozen_simulations, frozen_depth = settings[:2]
+    seat = settings[2] if len(settings) > 2 else seed % 2
+    if seat not in (0, 1):
+        raise ValueError('Candidate seat must be 0 or 1')
+    opponent = Agent(frozen if kind == 'frozen' else 'heuristic',
+                     frozen_simulations, seed=seed+20_000,
+                     tactical_depth=frozen_depth)
     xs, ps, players, teachers = [], [], [], []
     for _turn in range(max_turns):
         if kind == 'self':
@@ -78,6 +84,10 @@ def league(args):
         raise ValueError('Positive training counts required')
     if args.batch_size < 2:
         raise ValueError('Balanced replay needs batch-size >= 2')
+    if args.simulations < 0 or getattr(args,'frozen_simulations',16) < 0:
+        raise ValueError('Search simulation counts must be nonnegative')
+    if getattr(args,'balanced_seats',False) and args.games % 8:
+        raise ValueError('Balanced league seats require games divisible by 8')
     torch.set_num_threads(1)
     torch.manual_seed(args.seed)
     rng = np.random.default_rng(args.seed)
@@ -112,16 +122,21 @@ def league(args):
             started = time.perf_counter()
             recent = ReplayBuffer(args.replay_capacity)
             jobs = [(args.seed+iteration*100000+k,str(out/'actor.pt'),frozen,
-                     args.simulations,args.max_turns,('frozen','self','frozen','heuristic')[k%4])
+                     args.simulations,args.max_turns,('frozen','self','frozen','heuristic')[k%4],
+                     ((getattr(args,'frozen_simulations',16),getattr(args,'frozen_depth',2),
+                       (k//4)%2) if getattr(args,'balanced_seats',False) else
+                      (getattr(args,'frozen_simulations',16),getattr(args,'frozen_depth',2))))
                     for k in range(args.games)]
             outcomes = {'frozen':{'wins':0,'losses':0,'draws':0,'truncated':0},
                         'heuristic':{'wins':0,'losses':0,'draws':0,'truncated':0},
                         'self':{'wins':0,'losses':0,'draws':0,'truncated':0}}
+            seat_counts = {kind:{'0':0,'1':0} for kind in outcomes}
             for k,(episode,detail) in enumerate(pool.map(league_game,jobs),1):
                 history.add(episode);recent.add(episode)
                 key = ('truncated' if detail['outcome'] is None else 'wins' if detail['outcome']>0
                        else 'losses' if detail['outcome']<0 else 'draws')
                 outcomes[detail['kind']][key] += 1
+                seat_counts[detail['kind']][str(detail['seat'])] += 1
                 if k%4 == 0:
                     print(json.dumps({'round':iteration,'games':k,'total':args.games,
                                       'samples':len(recent.samples)}),flush=True)
@@ -138,7 +153,8 @@ def league(args):
             save_checkpoint(out/'latest.pt',model,**extra)
             save_checkpoint(out/'actor.pt',model)
             metrics = {'round':iteration,'outcomes':outcomes,'recent_samples':len(recent.samples),
-                       'samples':len(history.samples),'seconds':time.perf_counter()-started,**loss}
+                       'samples':len(history.samples),'candidate_seats':seat_counts,
+                       'seconds':time.perf_counter()-started,**loss}
             with (out/'metrics.jsonl').open('a',encoding='utf-8') as f:
                 f.write(json.dumps(metrics)+'\n')
             print(json.dumps(metrics),flush=True)

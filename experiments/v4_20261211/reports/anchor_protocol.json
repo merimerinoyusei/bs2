@@ -1,0 +1,11 @@
+{
+  "model": "runs/v4/anchored_025.pt",
+  "anchor_new_weight": 0.25,
+  "development_seed": 1100000,
+  "development_games": 12,
+  "holdout_seed": 1400000,
+  "holdout_games": 32,
+  "regression_seed": 1500000,
+  "reason": "First two league checkpoints lost the development comparison.",
+  "promote": false
+}

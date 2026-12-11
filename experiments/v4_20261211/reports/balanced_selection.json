@@ -1,0 +1,16 @@
+{
+  "name": "balanced",
+  "checkpoint": "runs/v4/balanced/iteration_000001.pt",
+  "development_seed": 2000000,
+  "holdout_seed": 2100000,
+  "regression_seed": 2200000,
+  "development_games": 12,
+  "holdout_games": 32,
+  "regression_games": 12,
+  "promote": false,
+  "holdout_min_score": 0.625,
+  "heuristic_min_score": 0.9,
+  "development_score": 0.20833333333333334,
+  "status": "not_promoted_development",
+  "model_sha256": "fdc03d7ab9a551e25d6e05692f2dbe41e05042178383ed29844be2b1252a7d63"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "runs/v4/anchored_025.pt",
+  "reachable_states_checked": 90,
+  "move_requests": 16,
+  "status": "passed",
+  "budget_ms": 300,
+  "requested_timeout_ms": 500,
+  "mean_ms": 271.2925687446841,
+  "p95_ms": 309.7387249581516,
+  "max_ms": 309.8720000125468,
+  "over_500ms": 0,
+  "note": "Windows localhost, while offline evaluation workers were running; soft deadline."
+}

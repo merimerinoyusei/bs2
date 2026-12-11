@@ -1,0 +1,13 @@
+{
+  "model": "runs/v4/league/iteration_000003.pt",
+  "reachable_states_checked": 90,
+  "move_requests": 16,
+  "status": "passed",
+  "budget_ms": 300,
+  "requested_timeout_ms": 500,
+  "mean_ms": 249.3371062373626,
+  "p95_ms": 288.6939499876462,
+  "max_ms": 311.77130003925413,
+  "over_500ms": 0,
+  "note": "Windows localhost, while offline evaluation workers were running; soft deadline."
+}

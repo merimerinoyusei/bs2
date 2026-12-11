@@ -1,0 +1,18 @@
+{
+  "candidate": "runs/v4/anchored_025.pt",
+  "recorded_before_initial_32_games_finished": true,
+  "initial_holdout_seed": 1400000,
+  "trigger": "Initial 32-game score >= 0.625, no truncation, but paired bootstrap lower bound <= 0.5",
+  "replication_games": 32,
+  "replication_seed": 2400000,
+  "simulations": 48,
+  "tactical_depth": 3,
+  "requirements": {
+    "replication_score_above": 0.5,
+    "pooled_64_game_score_at_least": 0.625,
+    "pooled_paired_bootstrap_lower_bound_above": 0.5,
+    "truncated": 0,
+    "heuristic_regression_score_at_least": 0.9
+  },
+  "note": "Exploratory follow-up with a fixed candidate; intervals are descriptive, not a familywise sequential significance guarantee. No further extension is planned."
+}

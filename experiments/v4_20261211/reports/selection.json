@@ -1,0 +1,36 @@
+{
+  "status": "not_promoted_holdout",
+  "development": [
+    {
+      "model": "runs/v4/league/iteration_000001.pt",
+      "wins": 3,
+      "losses": 8,
+      "draws": 1,
+      "truncated": 0,
+      "score_finished": 0.2916666666666667
+    },
+    {
+      "model": "runs/v4/league/iteration_000002.pt",
+      "wins": 5,
+      "losses": 7,
+      "draws": 0,
+      "truncated": 0,
+      "score_finished": 0.4166666666666667
+    },
+    {
+      "model": "runs/v4/league/iteration_000003.pt",
+      "wins": 7,
+      "losses": 5,
+      "draws": 0,
+      "truncated": 0,
+      "score_finished": 0.5833333333333334
+    }
+  ],
+  "selected_model": "runs/v4/league/iteration_000003.pt",
+  "promote": false,
+  "holdout_score": 0.484375,
+  "paired_95_interval": [
+    0.296875,
+    0.671875
+  ]
+}
