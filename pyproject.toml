@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bs2"
+version = "0.2.0"
+description = "11x11 heads-up Battlesnake with simultaneous MCTS and self-play learning"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "torch>=2.2"]
+
+[project.scripts]
+bs2 = "bs2.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bs2*"]

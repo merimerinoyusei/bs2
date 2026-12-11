@@ -1,0 +1,119 @@
+{
+  "model": "runs/strong/best.pt",
+  "opponent": "runs/strong/best.pt",
+  "games": 12,
+  "seed": 44000,
+  "simulations": 16,
+  "engine": "matrix",
+  "opponent_engine": "matrix",
+  "opponent_simulations": 16,
+  "opponent_tactical_depth": 2,
+  "opponent_neural_weight": 0.2,
+  "tactical_depth": 3,
+  "seats": {
+    "0": {
+      "wins": 4,
+      "losses": 1,
+      "draws": 1,
+      "truncated": 0
+    },
+    "1": {
+      "wins": 3,
+      "losses": 3,
+      "draws": 0,
+      "truncated": 0
+    }
+  },
+  "neural_weight": 0.2,
+  "max_turns": 500,
+  "device": "cpu",
+  "workers": 3,
+  "model_sha256": "2d96e92d8644c79d2917ad5f6d9a646f6d3704c21bd96f77c60a40437b21264c",
+  "opponent_sha256": "2d96e92d8644c79d2917ad5f6d9a646f6d3704c21bd96f77c60a40437b21264c",
+  "decision_ms": {
+    "mean": 63.75664080298693,
+    "p50": 62.68399999999019,
+    "p95": 106.44931000019824,
+    "max": 155.4590000000644
+  },
+  "wins": 7,
+  "losses": 4,
+  "draws": 1,
+  "truncated": 0,
+  "score_finished": 0.625,
+  "seconds": 85.555,
+  "details": [
+    {
+      "game": 1,
+      "candidate_seat": 0,
+      "turns": 34,
+      "outcome": "draws"
+    },
+    {
+      "game": 2,
+      "candidate_seat": 1,
+      "turns": 266,
+      "outcome": "losses"
+    },
+    {
+      "game": 3,
+      "candidate_seat": 0,
+      "turns": 246,
+      "outcome": "wins"
+    },
+    {
+      "game": 4,
+      "candidate_seat": 1,
+      "turns": 160,
+      "outcome": "wins"
+    },
+    {
+      "game": 5,
+      "candidate_seat": 0,
+      "turns": 131,
+      "outcome": "wins"
+    },
+    {
+      "game": 6,
+      "candidate_seat": 1,
+      "turns": 189,
+      "outcome": "losses"
+    },
+    {
+      "game": 7,
+      "candidate_seat": 0,
+      "turns": 175,
+      "outcome": "wins"
+    },
+    {
+      "game": 8,
+      "candidate_seat": 1,
+      "turns": 149,
+      "outcome": "wins"
+    },
+    {
+      "game": 9,
+      "candidate_seat": 0,
+      "turns": 143,
+      "outcome": "wins"
+    },
+    {
+      "game": 10,
+      "candidate_seat": 1,
+      "turns": 207,
+      "outcome": "wins"
+    },
+    {
+      "game": 11,
+      "candidate_seat": 0,
+      "turns": 252,
+      "outcome": "losses"
+    },
+    {
+      "game": 12,
+      "candidate_seat": 1,
+      "turns": 190,
+      "outcome": "losses"
+    }
+  ]
+}

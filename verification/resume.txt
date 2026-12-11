@@ -1,0 +1,2 @@
+{"iteration": 5, "phase": "neural-selfplay", "games": 2, "total": 2, "samples": 36775}
+{"iteration": 5, "total_games": 98, "games": 2, "phase": "neural-selfplay", "turns": 12, "truncated": 2, "outcomes_p0": [0, 0, 0], "samples": 36775, "seconds": 3.246, "loss": 1.3800304234027863, "policy_loss": 0.6101557314395905, "value_loss": 0.7698747217655182}

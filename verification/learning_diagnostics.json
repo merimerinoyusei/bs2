@@ -1,0 +1,40 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.3.5",
+  "cuda_available": false,
+  "input_samples": 128,
+  "comparison": {
+    "v1_initial": {
+      "config": {
+        "channels": 32,
+        "blocks": 3,
+        "head_activation": "relu"
+      },
+      "policy_logits_std_per_action": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "value_std": 4.674909903634727e-10,
+      "raw_policy_head_positive_fraction": 0.0
+    },
+    "v2_selected": {
+      "config": {
+        "channels": 32,
+        "blocks": 3,
+        "head_activation": "silu"
+      },
+      "policy_logits_std_per_action": [
+        1.6489633321762085,
+        1.6903586387634277,
+        2.8224267959594727,
+        2.4106552600860596
+      ],
+      "value_std": 0.18766745924949646,
+      "raw_policy_head_positive_fraction": 0.3143724203109741
+    }
+  }
+}

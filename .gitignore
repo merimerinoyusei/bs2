@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+runs/
+dist/
+build/
+*.egg-info/
+/distributions/bs2-portable-win64.zip

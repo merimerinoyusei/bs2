@@ -1,0 +1,600 @@
+{
+  "kind": "v3-experimental",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2220,
+      "sha256": "65ddb02bae57acf4faa781ff5b9cdf245f4bb6d4ddb8b9e452ec2a79284a452f"
+    },
+    {
+      "path": "README_V1.md",
+      "bytes": 9722,
+      "sha256": "7a0d4185a88f4d9c41f9718867b5f702373a304f6fdcfc4ea0b610c011a9874b"
+    },
+    {
+      "path": "README_V2.md",
+      "bytes": 7337,
+      "sha256": "44a0c60071c3de65923bab0f5cf24a8b2165793e624cb11849a3c192761cd8fe"
+    },
+    {
+      "path": "RESULTS.md",
+      "bytes": 2280,
+      "sha256": "5fdfe21da13bee0b390d1b0374dca657ee82b87452b923d9c6bdd274729289d2"
+    },
+    {
+      "path": "BENCHMARKS.md",
+      "bytes": 6501,
+      "sha256": "c1366ddef8cfb790c87014a000cadcc30e45d43bfd005184c0d7d437cdf61aaf"
+    },
+    {
+      "path": "TRIALS.md",
+      "bytes": 6526,
+      "sha256": "079af8b4d4c2ff22683258957a4f2d9d2a40e33c76913daf08f90b7794f83192"
+    },
+    {
+      "path": "V3_RECIPE.json",
+      "bytes": 1035,
+      "sha256": "bfecfca1ad6b85e561a02e82ddadc8553c07461bf5764b56bbfc6e09ab382c5e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 23,
+      "sha256": "ad988618f5fbe4348e96e0219b18e19743d9ac0d01baebc6bd652e280a5db548"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 380,
+      "sha256": "efb0d6b43acc81381e73fedb8abee0d0e7a2685e6f86450116a268a178cd5226"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 54,
+      "sha256": "2862c2882e59bee5b021465ff4ef96b333ccbf4cd22f8ca8751b42f59fbf9f53"
+    },
+    {
+      "path": "bs2/__init__.py",
+      "bytes": 67,
+      "sha256": "fb276f7a7645b8cb724bd99aeaa8d088d9d85201da49be372981684d5ac40449"
+    },
+    {
+      "path": "bs2/__main__.py",
+      "bytes": 61,
+      "sha256": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a"
+    },
+    {
+      "path": "bs2/baseline.py",
+      "bytes": 2043,
+      "sha256": "1faf57e94272e381fc682ff8f7b1b121d0b1310fda64eba9d2bbc8ba1ccc2132"
+    },
+    {
+      "path": "bs2/cli.py",
+      "bytes": 6161,
+      "sha256": "fafbe6de4613dffa7d127089f4ba626047b046ea66b44ca091f97fa1cf985c48"
+    },
+    {
+      "path": "bs2/curriculum.py",
+      "bytes": 8145,
+      "sha256": "c41a082fcbb062bf94deba49168e50382d34bdcac744465100866d4221cda430"
+    },
+    {
+      "path": "bs2/dynamic_strategy.py",
+      "bytes": 2741,
+      "sha256": "c83584aab2422f26eedead4be9e28a8cb833c956d87349f8376fcfa7976d15c4"
+    },
+    {
+      "path": "bs2/encoding.py",
+      "bytes": 1476,
+      "sha256": "997e01ea228175d1688889533a6465166c9c40cb82633c0d2ac1c6ca374bf3a7"
+    },
+    {
+      "path": "bs2/evaluation.py",
+      "bytes": 9937,
+      "sha256": "35810369804675bbbfb2bf7a60dc7772f6f29a1bbf33fe4bf17f305e27b047d0"
+    },
+    {
+      "path": "bs2/game.py",
+      "bytes": 7049,
+      "sha256": "7fa498d342af1eab647417eaae100b305e7636485af70592f4929ca684dc0c4d"
+    },
+    {
+      "path": "bs2/league.py",
+      "bytes": 7061,
+      "sha256": "d4588e18be4994cf5733d57237d81af055922e52fcab6e43522743b5ab4c9c6d"
+    },
+    {
+      "path": "bs2/lean_search.py",
+      "bytes": 1361,
+      "sha256": "a63475823fb6c3c44c74750563e40d3d2a9d16eb6b5aec50e4f0ea04b5f92578"
+    },
+    {
+      "path": "bs2/matrix_search.py",
+      "bytes": 10392,
+      "sha256": "4a5574db732119cfbd0869bb33cc92f6551d04acb374410b94103edd05d00cb8"
+    },
+    {
+      "path": "bs2/merged_search.py",
+      "bytes": 3619,
+      "sha256": "c08aeb490230798c014318dd3be0e36f6feaae759006087f34e71a7bc6feeda2"
+    },
+    {
+      "path": "bs2/model.py",
+      "bytes": 3825,
+      "sha256": "14633af584b54dcc2c1bc95b2e787a34894ac37209df47bc2dbfb6947503f4a5"
+    },
+    {
+      "path": "bs2/native/bs2_eval.dll",
+      "bytes": 5632,
+      "sha256": "3ddda3d7188cfe0391f90c7d404dce4c6e274b91df3a252156b0a88f929a985e"
+    },
+    {
+      "path": "bs2/native/eval.c",
+      "bytes": 3193,
+      "sha256": "5726c9666c4a94f9613ddf31cc0db07c6b9432fbb489b38b73d4e43034cab19e"
+    },
+    {
+      "path": "bs2/native_eval.py",
+      "bytes": 1774,
+      "sha256": "55ecc32c8e84ca4d7df54afa3546d73bcc222d5dbbea1edba3a9346d74e5c635"
+    },
+    {
+      "path": "bs2/refined_search.py",
+      "bytes": 2633,
+      "sha256": "8c53dfab750e189b59e1c13122d4661aef62c546704d8359c9c9abb94209e411"
+    },
+    {
+      "path": "bs2/search.py",
+      "bytes": 5441,
+      "sha256": "ccd2a969a8ac178ea8b229b4d80e0f828c39fb5cb25b0980efbd8e468da5cba8"
+    },
+    {
+      "path": "bs2/selfplay.py",
+      "bytes": 1736,
+      "sha256": "cbbb64b7005a85e9dc4a281ab087452dbd2e464c0cf71a8e37b8230aa56740f6"
+    },
+    {
+      "path": "bs2/server.py",
+      "bytes": 5203,
+      "sha256": "998564d5c5d631f1a57dfe4499ed3c79fca56a41d2fa5980baa87599eebbcc87"
+    },
+    {
+      "path": "bs2/strategy.py",
+      "bytes": 3191,
+      "sha256": "d6c2cbc5d6fabb58ec10a4bd84c1ffc056c861c8811fa43b76f459ce10a3c43f"
+    },
+    {
+      "path": "bs2/training.py",
+      "bytes": 6360,
+      "sha256": "cc40e236ad6f780e6dfbeb550918600ac3e60d340924f9621bd5a7989c7aea9b"
+    },
+    {
+      "path": "tests/test_game.py",
+      "bytes": 5365,
+      "sha256": "711bee00634762564d8e3d4a0a433cb49549de3ab19dd1492cadfadafbf04819"
+    },
+    {
+      "path": "tests/test_integration_v2.py",
+      "bytes": 2225,
+      "sha256": "3588ef2d4ae4ed72d0e2ff79e9431dfbb2f3c2404004adc62aba339d6b38d34d"
+    },
+    {
+      "path": "tests/test_learning.py",
+      "bytes": 7090,
+      "sha256": "298324e1692687dcaa5a430ab72e679cba6b7a37ecd4589600e3abb3e54668e9"
+    },
+    {
+      "path": "tests/test_matrix.py",
+      "bytes": 3275,
+      "sha256": "803b25700a9137caaead4ea6c8d5e6c2abb123bf42e03f054aabe0f2a11eb10b"
+    },
+    {
+      "path": "tests/test_refinements.py",
+      "bytes": 5365,
+      "sha256": "0ec5826c8a70a06c0b19a7d537536747cb579cb98d1c01dc8232cc6f899d9b4d"
+    },
+    {
+      "path": "tests/test_resume.py",
+      "bytes": 1591,
+      "sha256": "93b72a8f570c0bb6e8f3f12b6dc320bacf4dcc5c2f46cee80f3691355c1cefb8"
+    },
+    {
+      "path": "tests/test_server.py",
+      "bytes": 1740,
+      "sha256": "e2d152c9136f7a1de72dea9f463a1378f7e459e663aaa2a62e6889e47e626074"
+    },
+    {
+      "path": "tools/build_native.py",
+      "bytes": 677,
+      "sha256": "3b6790c486dc6abe1a94ce9853718a8758e9f369f8d8f09c7c584a328a5e14f5"
+    },
+    {
+      "path": "tools/finish_interrupted_eval.py",
+      "bytes": 3008,
+      "sha256": "f7e5037e9a7ece7364b98de6aa13b7db764810cffcb891edd3f42eeb3abfa7e4"
+    },
+    {
+      "path": "tools/make_report.py",
+      "bytes": 7537,
+      "sha256": "bea5c5d132ba26723b04df0a62647b06c4943241ed405e29d2a5ccd5772dba59"
+    },
+    {
+      "path": "tools/measure_http.py",
+      "bytes": 3884,
+      "sha256": "7cdfc19fd49040cced5a711fd35f3e4c389ea666e3445488b688123823125b04"
+    },
+    {
+      "path": "tools/package_release.py",
+      "bytes": 3199,
+      "sha256": "a924715b0ed4b89f49510bcb6c4e86d73221cd1a66221fceabe56b48e2085cd7"
+    },
+    {
+      "path": "tools/package_v3.py",
+      "bytes": 2911,
+      "sha256": "e98906322ed9e672234201cfc85b7c9d17e08a466cd9ab030822c150247a33f0"
+    },
+    {
+      "path": "tools/probe.py",
+      "bytes": 2731,
+      "sha256": "81101f5e8fd8f85272fe9f24c28690c3dd7f91ed2e0bd57a8e561253d6629a34"
+    },
+    {
+      "path": "tools/report_v3.py",
+      "bytes": 11722,
+      "sha256": "b2f0fd1b170ed3af8d85951ea640b5d0d4114c68e597ec9356a1bc458f58d50c"
+    },
+    {
+      "path": "tools/select_best.py",
+      "bytes": 1656,
+      "sha256": "fe88b305ee476c71ba3feb40ec8a95cbd396f5c62783522e5947566407b92968"
+    },
+    {
+      "path": "runs/strong/best.pt",
+      "bytes": 865449,
+      "sha256": "2d96e92d8644c79d2917ad5f6d9a646f6d3704c21bd96f77c60a40437b21264c"
+    },
+    {
+      "path": "runs/strong/best.selection.json",
+      "bytes": 1114,
+      "sha256": "ad5c41789b1d5318f13e703d731a18deb60b63d73ad17777cc90437cd50e741b"
+    },
+    {
+      "path": "runs/strong/iteration_000001.pt",
+      "bytes": 865449,
+      "sha256": "960f2c7374cf8fae6340c63f9525244d6a882583c2452cf628de142997f38213"
+    },
+    {
+      "path": "runs/strong/iteration_000002.pt",
+      "bytes": 865449,
+      "sha256": "dcc09589ca87bae8ac2fabdb9013702d20b9a7e5dd03f089b2c7ef57d8c0751a"
+    },
+    {
+      "path": "runs/strong/iteration_000003.pt",
+      "bytes": 865449,
+      "sha256": "db1fba48bf3c9937697bb758b6f63c7aad876bcdc09443781b9b053ba6e82152"
+    },
+    {
+      "path": "runs/strong/iteration_000004.pt",
+      "bytes": 865449,
+      "sha256": "2d96e92d8644c79d2917ad5f6d9a646f6d3704c21bd96f77c60a40437b21264c"
+    },
+    {
+      "path": "runs/strong/latest.pt",
+      "bytes": 864139,
+      "sha256": "e929ff92fe3e870d10c2fa4aecc06a883f3ba0f202279e2e97201fba84af1332"
+    },
+    {
+      "path": "runs/strong/metrics.jsonl",
+      "bytes": 1076,
+      "sha256": "3237d021c507491c47c25ecacdcf924e8ce43840c7968607bfabf2d2f1d3cfc9"
+    },
+    {
+      "path": "runs/strong/replay_000001.npz",
+      "bytes": 1106125,
+      "sha256": "3d5d654f4aaaaba236dc33744cc143538a14290a797fe379e3c9050bdad925fd"
+    },
+    {
+      "path": "runs/strong/replay_000002.npz",
+      "bytes": 1801114,
+      "sha256": "ed05153175b4f65a0134d49a30ac676a1810d154fdda722a08049902a619e664"
+    },
+    {
+      "path": "runs/strong/replay_000003.npz",
+      "bytes": 2549936,
+      "sha256": "e8c09cf26dced10994045b0ccf7b8762920ff7c645652e21c567d69c805648d2"
+    },
+    {
+      "path": "runs/strong/replay_000004.npz",
+      "bytes": 3313290,
+      "sha256": "34ecd311e23f401f5a74763048ad0acb1cfa2d4c74a3c645125004d210392c97"
+    },
+    {
+      "path": "runs/league/iteration_000001.pt",
+      "bytes": 865449,
+      "sha256": "bac4ca29f40fbc9244084189d4a54a5fc67fc11258350b220b71426a2b4a1495"
+    },
+    {
+      "path": "runs/league/iteration_000002.pt",
+      "bytes": 865449,
+      "sha256": "1ec84cd7f5a71e9c934fbeaf8dcf71006352c500fe1afd3478e306c726094d49"
+    },
+    {
+      "path": "runs/league/iteration_000003.pt",
+      "bytes": 865449,
+      "sha256": "b64136052bea2f0fc809f65792e5b9e171a2d02e617f770af6bd69aa1d499019"
+    },
+    {
+      "path": "runs/league/latest.pt",
+      "bytes": 864139,
+      "sha256": "80570db60c03c711312fe10c888198fa507e976759dbe72021f47b984fa39e84"
+    },
+    {
+      "path": "runs/league/metrics.jsonl",
+      "bytes": 1172,
+      "sha256": "e12b0bfc9b03a00aa19668e0632edd3c159d07c4a890ce9b18bed68bea4f97fa"
+    },
+    {
+      "path": "runs/league/replay_000001.npz",
+      "bytes": 3803178,
+      "sha256": "dfa3b2555798600b7dc9dce358fbe3ff65a0192209bbde87082f6e67e8d55539"
+    },
+    {
+      "path": "runs/league/replay_000002.npz",
+      "bytes": 4353698,
+      "sha256": "e56c01da8bd72aa103d3bf0a5d5d3a3c6e98173cebeebd066c12716f1603c4be"
+    },
+    {
+      "path": "runs/league/replay_000003.npz",
+      "bytes": 4674743,
+      "sha256": "19560c3d44af763fe27540ed706960c8d2e0dfdc0538a6a5b95599f4d8738ac1"
+    },
+    {
+      "path": "runs/v3_development/depth3.json",
+      "bytes": 2367,
+      "sha256": "af40ab2d55554dc428cfb087c22bd6699eb1ccb920eff76ed5efb4662ccdd570"
+    },
+    {
+      "path": "runs/v3_development/depth3_48.json",
+      "bytes": 2358,
+      "sha256": "277afb651cd29fd852444790d6357b4c2630ba308e30ffd0dc95e02414b1d656"
+    },
+    {
+      "path": "runs/v3_development/dynamic.json",
+      "bytes": 2381,
+      "sha256": "d89dbc2c3966fe6f564354dc2cf39e292511e8dd6bda07799f76e484e5793a3f"
+    },
+    {
+      "path": "runs/v3_development/league3_same_search.json",
+      "bytes": 2421,
+      "sha256": "ea364b6896afed07b471e0ef9a3d6047b97324ebae36254166ae5fa860600ae0"
+    },
+    {
+      "path": "runs/v3_development/lean3_48.json",
+      "bytes": 2365,
+      "sha256": "05b81b4a6d01ef9c97aa66d5665f3623e959113c2cd9d64d3d440adaae88585b"
+    },
+    {
+      "path": "runs/v3_development/merged.json",
+      "bytes": 2382,
+      "sha256": "c80795374e21048b930d684bc07f13ed0a4d3f83b62795abe618db7e85f96ec2"
+    },
+    {
+      "path": "runs/v3_development/refined.json",
+      "bytes": 2369,
+      "sha256": "cb1e0fc86eb720ae41c2c73d6f2f364e5fc81e89a9f01a3f21a2def2074f4e62"
+    },
+    {
+      "path": "runs/v3_development/weight0.json",
+      "bytes": 2383,
+      "sha256": "f8590d837a63860509a742125edb0d050b271ed61c886600f2708a3961b9dc8a"
+    },
+    {
+      "path": "runs/v3_validation/aa.json",
+      "bytes": 1959,
+      "sha256": "4f71015306057f58cdbd679e1240f2a02631783a4abf0e3aa342a72d68dad12b"
+    },
+    {
+      "path": "runs/v3_validation/dynamic.json",
+      "bytes": 3690,
+      "sha256": "a1cc2ebe90d551abf7900c51c24a2be14d24c95ae82dea16f0e7671c5fe8ab45"
+    },
+    {
+      "path": "runs/v3_final/combined_vs_heuristic.json",
+      "bytes": 3183,
+      "sha256": "d08a6e00a989b53de1ba6f62eb49235ebbb2cce9fc28f4cfe949b8c252725592"
+    },
+    {
+      "path": "runs/v3_final/combined_vs_heuristic_search.json",
+      "bytes": 2349,
+      "sha256": "89688207a4eecb4968a7a59eeda43aa599afa876a297a89602d0b9b3cad4cf43"
+    },
+    {
+      "path": "runs/v3_final/combined_vs_v2.json",
+      "bytes": 3708,
+      "sha256": "24860dd0c4fb91fbf03c626a9a200c60b00dc6bb46580da7752e030d184b2e7d"
+    },
+    {
+      "path": "runs/v3_final/deep48_vs_v2.json",
+      "bytes": 3592,
+      "sha256": "0730eae85c9b7d990c8d31a3a3c11814b465acf274addfd7c0090dcafd479a93"
+    },
+    {
+      "path": "runs/v3_final/http_combined.json",
+      "bytes": 1417,
+      "sha256": "b915a722768e84d6af24a0fdd5a0fc5ed445461cf7fe1072ac368a687110bce1"
+    },
+    {
+      "path": "runs/v3_final/http_deep48.json",
+      "bytes": 1424,
+      "sha256": "bcd8f68ace56600672baa38517b9d9c1b0d7583eed786a87dc8979cf4e3861b5"
+    },
+    {
+      "path": "runs/v3_final/league3_same_search.json",
+      "bytes": 3731,
+      "sha256": "f58f1b23148ad19fcba732c1eecc78ecee650da80d73f17fa38dd005715f8711"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0001.json",
+      "bytes": 97423,
+      "sha256": "c3688fc104cf440b2223a8d2631c6eac2f28a6666a64fee26ae78939e0e01ebd"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0002.json",
+      "bytes": 95659,
+      "sha256": "ffe6e63394bd9e94007b762146bb855c6ab8c80db80a11324af9de08622fcf2f"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0003.json",
+      "bytes": 87229,
+      "sha256": "2a3c2e9b38142a2c3b118edc3b194131631ba96d6f3e52aa8fc6a4cec0621205"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0004.json",
+      "bytes": 102231,
+      "sha256": "00629a50dfe449a7fcb37db20450b0cfdf0eb321aaf51f231d1b14449a2a4eae"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0005.json",
+      "bytes": 49560,
+      "sha256": "ece1d97a1c2cfb0a75363f31ddbd50c6d1d1ac8d9782763ee84533056f5da20b"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0006.json",
+      "bytes": 78694,
+      "sha256": "e8be0c2062ca974bb9b96d432b9f1e616ed7a42ec866083c3048dabcaa719feb"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0007.json",
+      "bytes": 76695,
+      "sha256": "15e0d4f4225860e7f96cc55855958ed1cd5192825ef0de5dfa3a1ce39754b29f"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0008.json",
+      "bytes": 85225,
+      "sha256": "73abcf392a5554f004740a95a3d186cb4ad0143c3720110a02fe21ad7ef23764"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0009.json",
+      "bytes": 102375,
+      "sha256": "ef1e9f9d7359c13f0314a54ba253f8eed80a4f92a439d3c6715473581620a315"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0010.json",
+      "bytes": 39442,
+      "sha256": "636383f7ad17550ca25f7180e9e4a8693167aa40dbff98479cc2ca1cf57d9268"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0011.json",
+      "bytes": 78681,
+      "sha256": "126fd67bddd37f2b24b52586af6b5ac58db637c17a3fe28cffda8c85d3724849"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0012.json",
+      "bytes": 90141,
+      "sha256": "9e94605967c2387199d16ff3e8a24283e8c52f0952bae5255171c2b2a7affb88"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0013.json",
+      "bytes": 77706,
+      "sha256": "d04390c0ce9ec2af10b25bddee4129903a979b377d896bfd08910fa2de8df759"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0014.json",
+      "bytes": 92985,
+      "sha256": "06730cd0d4f3b415163cf30ab3321d582d5c1760cc638cb753aa5cf836009d45"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0015.json",
+      "bytes": 141349,
+      "sha256": "c75fe0c1102c72da1f1ab0a452f8e5984de6798431316785ed56e26ba494af4f"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0016.json",
+      "bytes": 102735,
+      "sha256": "34540045f5efd34fc4053cd5e99088a8407a9eaf71c4a48826f34968bf78d756"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0017.json",
+      "bytes": 104024,
+      "sha256": "eeaf82b3a5c6439f2f383b8673b067fbdd2f500cae5ccace94d6357b1c8b0557"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0018.json",
+      "bytes": 66827,
+      "sha256": "2a7e85b7dd9bbe7380da154321c215e8227268369783755516226c33b859bedf"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0019.json",
+      "bytes": 12029,
+      "sha256": "98d9a2c196426ea6dbe9e20be5285dc1e855a262a0cc4f64ca7dd49d483c58f9"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0020.json",
+      "bytes": 107566,
+      "sha256": "2b1410c08a7e304e1c4b104a63e068b677c9f8ee731d7ade716d4412a91183bb"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0021.json",
+      "bytes": 67145,
+      "sha256": "63179fe6c6238f0f54dba6bd9a3b05fb8dcfffcc454d0f15a150c10f302608c0"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0022.json",
+      "bytes": 111408,
+      "sha256": "84c699dab22b5e189f4262339be0b740ecc91376aed15ec73dc834fb0dbc3857"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0023.json",
+      "bytes": 149405,
+      "sha256": "faf404280a3d6e677e37b83447af7425a56d681ada7d4c13f0b0ddd7d4c37191"
+    },
+    {
+      "path": "runs/v3_final/replays/game_0024.json",
+      "bytes": 117028,
+      "sha256": "3137afd4d94b955efc76dd2b02d7718e783a1252e516e34669c56d84730ee61e"
+    },
+    {
+      "path": "verification/learning_diagnostics.json",
+      "bytes": 960,
+      "sha256": "62f3d745fb31fad91ae845248e3683f1361acd9e1e1eb9f5197dbbe571cf52c7"
+    },
+    {
+      "path": "verification/native-equivalence.json",
+      "bytes": 33,
+      "sha256": "b236172ba636bc48391fb15e183ae59ac035f282ff931690cc25e6a6129bce0a"
+    },
+    {
+      "path": "verification/resume.txt",
+      "bytes": 351,
+      "sha256": "1892eccd2cdf3ee2f5e1df070f15364ef4e46cbedb0cac8733dbac636e70dc8e"
+    },
+    {
+      "path": "verification/tests.txt",
+      "bytes": 5761,
+      "sha256": "9a8a7824c1d8938c393dfec0c5752730fe1df5230e4ea6f8f6cce14c0df3be88"
+    },
+    {
+      "path": "runs/tests-v3-final.log",
+      "bytes": 7299,
+      "sha256": "37440d14cd3fa4eea1b33f649a4e44bdd53d301437017a30b508cac0a4405137"
+    },
+    {
+      "path": "runs/native-validation.log",
+      "bytes": 205,
+      "sha256": "7830c088cd502411e382b08b375aeef5549f1934b6f46064c296f62d3d487c1f"
+    },
+    {
+      "path": "runs/league-training.log",
+      "bytes": 2189,
+      "sha256": "e6066ea3923473f209a1f3f1ae4083459170729ad6c8f8c6e36ce0d6534e8a3f"
+    },
+    {
+      "path": "runs/deep48-final.log",
+      "bytes": 1295,
+      "sha256": "8fefad57bb58ff0b3d6c480171415037bf882135a96a8fb16a3b210374559a1d"
+    },
+    {
+      "path": "runs/deep48-recovered.jsonl",
+      "bytes": 344,
+      "sha256": "17a4b1a7ecfc4ccd68bd4faf98a4e4c8faad2edb87e2c076a61bbc94d3816f98"
+    }
+  ]
+}

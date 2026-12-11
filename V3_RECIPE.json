@@ -1,0 +1,36 @@
+{
+  "status": "experimental; stable v2 remains separately saved",
+  "stable_model": "runs/strong/best.pt",
+  "stable_sha256": "2d96e92d8644c79d2917ad5f6d9a646f6d3704c21bd96f77c60a40437b21264c",
+  "candidate_model": "runs/league/iteration_000003.pt",
+  "candidate_sha256": "b64136052bea2f0fc809f65792e5b9e171a2d02e617f770af6bd69aa1d499019",
+  "engine": "matrix",
+  "tactical_depth": 3,
+  "simulations": 48,
+  "neural_weight": 0.2,
+  "port": 8001,
+  "budget_ms": 300,
+  "seed_protocol": "seat",
+  "reports": [
+    "runs/v3_final/deep48_vs_v2.json",
+    "runs/v3_final/league3_same_search.json",
+    "runs/v3_final/combined_vs_v2.json",
+    "runs/v3_final/combined_vs_heuristic.json",
+    "runs/v3_final/combined_vs_heuristic_search.json",
+    "runs/v3_final/http_combined.json"
+  ],
+  "paired_score_intervals": {
+    "deep": [
+      0.4583333333333333,
+      0.875
+    ],
+    "learning": [
+      0.2916666666666667,
+      0.7916666666666666
+    ],
+    "combined": [
+      0.625,
+      0.875
+    ]
+  }
+}

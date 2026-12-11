@@ -1,0 +1,5 @@
+states 608 maximum_error 0.0
+strategic_value ms 17.684
+native_value ms 3.09
+MatrixMCTS 99.72 [[1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+NativeMCTS 99.89 [[1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0]]

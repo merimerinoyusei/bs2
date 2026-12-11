@@ -1,0 +1,21 @@
+{"round": 1, "games": 4, "total": 24, "samples": 925}
+{"round": 1, "games": 8, "total": 24, "samples": 1719}
+{"round": 1, "games": 12, "total": 24, "samples": 2714}
+{"round": 1, "games": 16, "total": 24, "samples": 3731}
+{"round": 1, "games": 20, "total": 24, "samples": 4618}
+{"round": 1, "games": 24, "total": 24, "samples": 5586}
+{"round": 1, "outcomes": {"frozen": {"wins": 7, "losses": 5, "draws": 0, "truncated": 0}, "heuristic": {"wins": 6, "losses": 0, "draws": 0, "truncated": 0}, "self": {"wins": 3, "losses": 3, "draws": 0, "truncated": 0}}, "recent_samples": 5586, "samples": 42343, "seconds": 251.03324989999965, "loss": 1.2716386198997498, "policy_loss": 0.6429228484630585, "value_loss": 0.6287157727777958}
+{"round": 2, "games": 4, "total": 24, "samples": 889}
+{"round": 2, "games": 8, "total": 24, "samples": 1975}
+{"round": 2, "games": 12, "total": 24, "samples": 2618}
+{"round": 2, "games": 16, "total": 24, "samples": 3355}
+{"round": 2, "games": 20, "total": 24, "samples": 4404}
+{"round": 2, "games": 24, "total": 24, "samples": 5270}
+{"round": 2, "outcomes": {"frozen": {"wins": 7, "losses": 3, "draws": 2, "truncated": 0}, "heuristic": {"wins": 5, "losses": 1, "draws": 0, "truncated": 0}, "self": {"wins": 1, "losses": 4, "draws": 1, "truncated": 0}}, "recent_samples": 5270, "samples": 47613, "seconds": 249.45944710000003, "loss": 1.2415430399775504, "policy_loss": 0.6339357838779688, "value_loss": 0.6076072557270527}
+{"round": 3, "games": 4, "total": 24, "samples": 874}
+{"round": 3, "games": 8, "total": 24, "samples": 1689}
+{"round": 3, "games": 12, "total": 24, "samples": 2493}
+{"round": 3, "games": 16, "total": 24, "samples": 3343}
+{"round": 3, "games": 20, "total": 24, "samples": 4403}
+{"round": 3, "games": 24, "total": 24, "samples": 5440}
+{"round": 3, "outcomes": {"frozen": {"wins": 9, "losses": 3, "draws": 0, "truncated": 0}, "heuristic": {"wins": 6, "losses": 0, "draws": 0, "truncated": 0}, "self": {"wins": 2, "losses": 3, "draws": 1, "truncated": 0}}, "recent_samples": 5440, "samples": 50000, "seconds": 238.71212620000006, "loss": 1.232330560386181, "policy_loss": 0.6340259947627783, "value_loss": 0.5983045700192452}

@@ -34,7 +34,7 @@ python -m unittest discover -s tests -v
 
 ## Pythonをインストールせずに実行（Windows x64）
 
-[ポータブル版](distributions/bs2-portable-win64.zip) をダウンロードして「すべて展開」し、`start.cmd` を実行します。Python・依存パッケージ・V3モデル同梱のCPU推論専用版です。起動ポートは8001。Windows実機での動作確認は未実施です。詳細は [説明書](distributions/README-win64.txt) を参照してください。
+このリポジトリを `Code → Download ZIP` からダウンロードして「すべて展開」し、`distributions/assemble-windows.cmd` をダブルクリックします。復元された `bs2-portable-win64.zip` をさらに「すべて展開」して、`start.cmd` を実行します。大きなZIPは転送のため `distributions/parts/` に分割保存し、復元時にバイト単位で元のZIPへ戻します。Python・依存パッケージ・V3モデル同梱のCPU推論専用版です。起動ポートは8001。Windows実機での動作確認は未実施です。詳細は [説明書](distributions/README-win64.txt) を参照してください。
 
 ## 保存済みの学習データ
 

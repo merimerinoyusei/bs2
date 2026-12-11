@@ -1,0 +1,48 @@
+{
+  "criterion": "development score including truncations as zero, later round breaks ties",
+  "source": "runs/strong/iteration_000004.pt",
+  "sha256": "2d96e92d8644c79d2917ad5f6d9a646f6d3704c21bd96f77c60a40437b21264c",
+  "benchmark": {
+    "opponent": "heuristic",
+    "seed": 8000,
+    "games": 12,
+    "simulations": 16,
+    "engine": "matrix",
+    "tactical_depth": 2,
+    "neural_weight": 0.2,
+    "max_turns": 500
+  },
+  "selected_wins": 12,
+  "selected_losses": 0,
+  "candidates": [
+    {
+      "model": "runs/strong/iteration_000001.pt",
+      "wins": 12,
+      "losses": 0,
+      "draws": 0,
+      "truncated": 0
+    },
+    {
+      "model": "runs/strong/iteration_000002.pt",
+      "wins": 11,
+      "losses": 1,
+      "draws": 0,
+      "truncated": 0
+    },
+    {
+      "model": "runs/strong/iteration_000003.pt",
+      "wins": 10,
+      "losses": 2,
+      "draws": 0,
+      "truncated": 0
+    },
+    {
+      "model": "runs/strong/iteration_000004.pt",
+      "wins": 12,
+      "losses": 0,
+      "draws": 0,
+      "truncated": 0
+    }
+  ],
+  "original_source_path": "runs/strong_v2/iteration_000004.pt"
+}

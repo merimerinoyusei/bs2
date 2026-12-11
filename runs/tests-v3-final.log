@@ -1,0 +1,75 @@
+test_lone_survivor_is_terminal (test_game.RequestTests.test_lone_survivor_is_terminal) ... ok
+test_own_perspective_and_rules (test_game.RequestTests.test_own_perspective_and_rules) ... ok
+test_reject_nonstandard_rules (test_game.RequestTests.test_reject_nonstandard_rules) ... ok
+test_reject_other_board_size (test_game.RequestTests.test_reject_other_board_size) ... ok
+test_body_collision (test_game.RulesTests.test_body_collision) ... ok
+test_collision_with_snake_that_also_self_collides (test_game.RulesTests.test_collision_with_snake_that_also_self_collides) ... ok
+test_food_grows_both_before_head_to_head (test_game.RulesTests.test_food_grows_both_before_head_to_head) ... ok
+test_food_minimum_and_no_overlap (test_game.RulesTests.test_food_minimum_and_no_overlap) ... ok
+test_growth_duplicates_moved_tail (test_game.RulesTests.test_growth_duplicates_moved_tail) ... ok
+test_head_to_head_longer_wins (test_game.RulesTests.test_head_to_head_longer_wins) ... ok
+test_head_to_head_tie (test_game.RulesTests.test_head_to_head_tie) ... ok
+test_last_health_food_saves (test_game.RulesTests.test_last_health_food_saves) ... ok
+test_mask_does_not_depend_on_opponent_action (test_game.RulesTests.test_mask_does_not_depend_on_opponent_action) ... ok
+test_opponent_old_tail_vacates_even_when_eating (test_game.RulesTests.test_opponent_old_tail_vacates_even_when_eating) ... ok
+test_random_food_and_deterministic_seed (test_game.RulesTests.test_random_food_and_deterministic_seed) ... ok
+test_stacked_tail_does_not_vacate (test_game.RulesTests.test_stacked_tail_does_not_vacate) ... ok
+test_starvation (test_game.RulesTests.test_starvation) ... ok
+test_starved_opponent_body_is_removed_before_collisions (test_game.RulesTests.test_starved_opponent_body_is_removed_before_collisions) ... ok
+test_terminal_rejected (test_game.RulesTests.test_terminal_rejected) ... ok
+test_vacated_own_tail_is_safe (test_game.RulesTests.test_vacated_own_tail_is_safe) ... ok
+test_wall_death (test_game.RulesTests.test_wall_death) ... ok
+test_real_http_move_with_neural_search (test_integration_v2.IntegrationTests.test_real_http_move_with_neural_search) ... 127.0.0.1 - - [04/Dec/2026 16:19:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:19:54] "POST /start HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:19:54] "POST /move HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:19:54] "POST /end HTTP/1.1" 200 -
+ok
+test_spawn_worker_matches_serial_episode (test_integration_v2.IntegrationTests.test_spawn_worker_matches_serial_episode) ... ok
+test_all_symmetries_actions_follow_board (test_learning.EncodingTests.test_all_symmetries_actions_follow_board) ... ok
+test_perspective_swap (test_learning.EncodingTests.test_perspective_swap) ... ok
+test_negative_policy_and_value_heads_keep_gradients (test_learning.LearningTests.test_negative_policy_and_value_heads_keep_gradients) ... ok
+test_neural_value_is_antisymmetric (test_learning.LearningTests.test_neural_value_is_antisymmetric) ... ok
+test_old_relu_checkpoint_behavior_preserved (test_learning.LearningTests.test_old_relu_checkpoint_behavior_preserved) ... ok
+test_selfplay_training_and_checkpoint_roundtrip (test_learning.LearningTests.test_selfplay_training_and_checkpoint_roundtrip) ... ok
+test_truncation_is_reported (test_learning.LearningTests.test_truncation_is_reported) ... ok
+test_expired_deadline_returns_valid_policy (test_learning.SearchTests.test_expired_deadline_returns_valid_policy) ... ok
+test_only_surviving_action_selected (test_learning.SearchTests.test_only_surviving_action_selected) ... ok
+test_player_one_maximizes_own_value (test_learning.SearchTests.test_player_one_maximizes_own_value) ... ok
+test_seed_reproducible (test_learning.SearchTests.test_seed_reproducible) ... ok
+test_visit_accounting (test_learning.SearchTests.test_visit_accounting) ... ok
+test_winning_head_to_head_found (test_learning.SearchTests.test_winning_head_to_head_found) ... ok
+test_matching_pennies_requires_mixing (test_matrix.MatrixGameTests.test_matching_pennies_requires_mixing) ... ok
+test_random_game_duality (test_matrix.MatrixGameTests.test_random_game_duality) ... ok
+test_rock_paper_scissors (test_matrix.MatrixGameTests.test_rock_paper_scissors) ... ok
+test_saddle_and_player_one_sign (test_matrix.MatrixGameTests.test_saddle_and_player_one_sign) ... ok
+test_bitboard_no_horizontal_wrap (test_matrix.TacticalTests.test_bitboard_no_horizontal_wrap) ... ok
+test_decision_identical_when_player_labels_swapped (test_matrix.TacticalTests.test_decision_identical_when_player_labels_swapped) ... ok
+test_full_board_distance (test_matrix.TacticalTests.test_full_board_distance) ... ok
+test_head_to_head_trap_avoided_before_any_simulations (test_matrix.TacticalTests.test_head_to_head_trap_avoided_before_any_simulations) ... ok
+test_short_budget_has_valid_fallback (test_matrix.TacticalTests.test_short_budget_has_valid_fallback) ... ok
+test_value_antisymmetric (test_matrix.TacticalTests.test_value_antisymmetric) ... ok
+test_visit_accounting (test_matrix.TacticalTests.test_visit_accounting) ... ok
+test_balanced_replay_half_recent_examples (test_refinements.RefinementTests.test_balanced_replay_half_recent_examples) ... ok
+test_duplicate_chance_particles_share_child_statistics (test_refinements.RefinementTests.test_duplicate_chance_particles_share_child_statistics) ... ok
+test_dynamic_old_head_not_released_early (test_refinements.RefinementTests.test_dynamic_old_head_not_released_early) ... ok
+test_dynamic_value_antisymmetric (test_refinements.RefinementTests.test_dynamic_value_antisymmetric) ... ok
+test_forced_next_turn_win_backed_up_without_network_dilution (test_refinements.RefinementTests.test_forced_next_turn_win_backed_up_without_network_dilution) ... ok
+test_lean_only_calls_network_at_root (test_refinements.RefinementTests.test_lean_only_calls_network_at_root) ... ok
+test_lean_rejects_misleading_value_weight (test_refinements.RefinementTests.test_lean_rejects_misleading_value_weight) ... ok
+test_native_evaluator_matches_python_and_search (test_refinements.RefinementTests.test_native_evaluator_matches_python_and_search) ... ok
+test_refined_and_merged_reproducible (test_refinements.RefinementTests.test_refined_and_merged_reproducible) ... ok
+test_same_engine_same_physical_seat_rng_gives_identical_aa_replays (test_refinements.RefinementTests.test_same_engine_same_physical_seat_rng_gives_identical_aa_replays) ... ok
+test_seat_invariance_for_new_engines (test_refinements.RefinementTests.test_seat_invariance_for_new_engines) ... ok
+test_resume_matches_uninterrupted_cpu_training (test_resume.ResumeTests.test_resume_matches_uninterrupted_cpu_training) ... ok
+test_battlesnake_lifecycle (test_server.ServerTests.test_battlesnake_lifecycle) ... 127.0.0.1 - - [04/Dec/2026 16:20:07] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:07] "POST /start HTTP/1.0" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:07] "POST /move HTTP/1.0" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:07] "POST /end HTTP/1.0" 200 -
+ok
+test_invalid_board_rejected (test_server.ServerTests.test_invalid_board_rejected) ... 127.0.0.1 - - [04/Dec/2026 16:20:07] "POST /move HTTP/1.0" 400 -
+ok
+
+----------------------------------------------------------------------
+Ran 61 tests in 13.467s
+
+OK
